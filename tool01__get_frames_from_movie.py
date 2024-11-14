@@ -1,7 +1,9 @@
+import utils.session
 import cv2
 import os
 import argparse
 
+import utils.transport
 #Set up the argument parser
 parser = argparse.ArgumentParser(description="Extract frames from a video file every second.")
 parser.add_argument("video_file", type=str, help="Path to the video file")
